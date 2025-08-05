@@ -1,52 +1,67 @@
-body{
-    margin:0;
-    padding-top: 100px;
+body {
+    margin: 0;
+    height: 100vh; /* Full viewport height */
+    display: flex;
+    flex-direction: column; /* So elements stack vertically */
+    justify-content: center; /* Vertical centering */
+    align-items: center;     /* Horizontal centering */
     font-weight: bold;
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+     /* Space between elements */
 }
-h1{
+
+h1 {
     font-weight: bolder;
 }
-h1,p,.buttons{
+
+.buttons {
     display: flex;
-    align-items: center;
-    justify-content: center;
+    gap: 10px;
 }
-button{
+
+button {
     font-size: 2rem;
-    padding:1px;
-    margin:8px;
-    border:none;
-    border-radius:8px;
+    padding: 1px;
+    margin: 8px;
+    border: none;
+    border-radius: 8px;
     cursor: pointer;
     text-shadow: 1px 1px 3px black;
 }
-button:hover{
+
+button:hover {
     font-size: 2.2rem;
     box-shadow: 1px 1px 4px black;
-
 }
-.rock{
+
+#rock {
     background-color: red;
 }
 
-.paper{
+#paper {
     background-color: rgb(0, 162, 255);
 }
-.scissor{
+
+#scissor {
     background-color: rgb(76, 218, 76);
 }
-.score{
+
+.score {
     display: flex;
     align-items: center;
     justify-content: center;
+    gap: 10px;
 }
-.score p{
-    padding:10px;
+
+.score p {
+    padding: 10px;
 }
-#myScore{
+
+#myScore {
     color: red;
 }
-#ComputerScore{
-    color:green;
+
+#ComputerScore {
+    color: green;
 }
